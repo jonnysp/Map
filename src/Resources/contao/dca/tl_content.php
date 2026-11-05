@@ -2,10 +2,11 @@
 
 use Contao\System;
 use Contao\Backend;
-use Map\Model\MapModel;
 use Contao\DataContainer;
 use Contao\StringUtil;
 use Contao\Image;
+
+use Jonnysp\Map\Model\MapModel;
 
 $GLOBALS['TL_DCA']['tl_content']['palettes']['map_viewer'] = '{type_legend},type;{map_legend},map;{protected_legend:hide};{expert_legend:hide},cssID,space;{invisible_legend:hide},invisible,start,stop';
 $GLOBALS['TL_DCA']['tl_content']['fields']['map'] = array

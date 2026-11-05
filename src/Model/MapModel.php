@@ -1,5 +1,5 @@
 <?php
-namespace Map\Model;
+namespace Jonnysp\Map\Model;
 
 use Contao\Model;
 
