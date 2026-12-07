@@ -4,6 +4,4 @@ services:
         autoconfigure: true
 
     Jonnysp\Map\:
-        resource: ../
-        exclude:
-            - ../Resources/*
+        resource: ../src/

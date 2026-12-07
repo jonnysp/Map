@@ -11,22 +11,23 @@
         }
     ],
     "require": {
-        "php":">=8.4.0",
-        "contao/core-bundle":"^6.0"
+        "php":"^8.4",
+        "contao/core-bundle":"^5.7 || ^6.0",
+        "symfony/dependency-injection":"^7.4 || ^8.0",
+        "symfony/http-foundation":"^7.4 || ^8.0",
+        "symfony/http-kernel":"^7.4 || ^8.0"
+    },
+    "require-dev": {
+        "contao/manager-plugin":"^2.0"
     },
     "conflict": {
-         "contao/core-bundle": "<6.0"
+         "contao/core-bundle": "<5.7",
+         "contao/manager-plugin": "<2.0 || >=3.0"
     },
     "autoload": {
         "psr-4": {
             "Jonnysp\\Map\\": "src/"
-        },
-        "exclude-from-classmap": [
-            "src/Resources/contao/config/",
-            "src/Resources/contao/dca/",
-            "src/Resources/contao/languages/",
-            "src/Resources/contao/templates/"
-        ]
+        }
     },
     "config": {
         "preferred-install": "dist"
