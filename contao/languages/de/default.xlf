@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
-  <file datatype="plaintext" original="src/Resources/contao/languages/de/default.xlf" source-language="en" target-language="de">
+  <file datatype="plaintext" original="contao/languages/de/default.xlf" source-language="en" target-language="de">
     <body>
         <!-- Kategorie im Elementtyp-Dropdown -->
         <trans-unit id="CTE.map">

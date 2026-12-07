@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
-  <file datatype="plaintext" original="src/Resources/contao/languages/en/tl_map_points.xlf" source-language="en" target-language="en">
+  <file datatype="plaintext" original="contao/languages/en/tl_map_points.xlf" source-language="en" target-language="en">
     <body>
       <!-- Fields -->
       <trans-unit id="tl_map_points.title.0">
