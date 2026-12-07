@@ -1,7 +1,5 @@
 <?php
 use Contao\ArrayUtil;
-use Contao\System;
-use Symfony\Component\HttpFoundation\Request;
 
 use Jonnysp\Map\Model\MapModel;
 use Jonnysp\Map\Model\MapPointsModel;
@@ -18,15 +16,3 @@ $GLOBALS['BE_MOD']['map']['map' ] = array
 
 
 $GLOBALS['BE_FFL']['positionselectorfield'] = PositionSelectorField::class;
-
-
-/**
- * Style sheet
- */
-if (System::getContainer()->get('contao.routing.scope_matcher')
-	->isBackendRequest(System::getContainer()->get('request_stack')->getCurrentRequest() ?? Request::create(''))
-)  
-{
-	$GLOBALS['TL_CSS'][] = 'bundles/jonnyspmap/map.css|static';
-
-}

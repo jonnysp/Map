@@ -11,9 +11,6 @@ class PositionSelectorField extends Widget
 
     public function generate(): string
     {
-        $GLOBALS['TL_JAVASCRIPT'][] = 'bundles/jonnyspmap/leaflet.js';
-        $GLOBALS['TL_CSS'][] = 'bundles/jonnyspmap/leaflet.css';
-
         $olmapname = 'olmap' . $this->__get('currentRecord') . '_' . $this->strId;
 
         if (!is_array($this->varValue)) {
@@ -96,13 +93,7 @@ class PositionSelectorField extends Widget
                     mapInstance.on("click", onMapClick);
                 }
 
-                if (document.readyState === "complete" || document.readyState === "interactive") {
-                    initMap();
-                } else {
-                    window.addEventListener("DOMContentLoaded", initMap);
-                }
-
-                setTimeout(initMap, 150);
+                initMap();
             })();
             </script>';
 
