@@ -103,7 +103,6 @@ class PositionSelectorField extends Widget
                 }
 
                 setTimeout(initMap, 150);
-                setTimeout(initViewer, 500);
             })();
             </script>';
 
