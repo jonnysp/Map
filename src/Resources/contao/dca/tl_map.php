@@ -81,7 +81,7 @@ $GLOBALS['TL_DCA']['tl_map'] = array
 			'default'				  => '',
 			'inputType'               => 'text',
 			'eval'                    => array('mandatory'=>false, 'allowHtml'=>true,'preserveTags'=>true,'maxlength'=>128, 'tl_class'=>'w100 clr'),
-			'sql'                     => "text NOT NULL default ''"
+			'sql'                     => "text NULL"
 		),
 		'description' => array
 		(
