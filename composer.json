@@ -13,7 +13,6 @@
     "require": {
         "php":"^8.4",
         "contao/core-bundle":"^5.7 || ^6.0",
-        "symfony/config":"^7.4 || ^8.0",
         "symfony/dependency-injection":"^7.4 || ^8.0",
         "symfony/http-foundation":"^7.4 || ^8.0",
         "symfony/http-kernel":"^7.4 || ^8.0"
