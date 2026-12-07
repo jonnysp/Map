@@ -38,7 +38,7 @@
     };    
 
 
-    document.addEventListener('DOMContentLoaded', function () {
+    (function () {
         
         map_{{id}} = L.map('cmap_{{id}}').setView(default_pos_{{id}}, default_zoom_{{id}});
     
@@ -93,6 +93,6 @@
 
         map_{{id}}.on('popupclose',PopupHide_{{id}});
 
-    });
+    })();
 
 </script>
